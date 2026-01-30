@@ -1,0 +1,297 @@
+/* =========================
+   1. 기본 리셋 및 공통 설정
+========================= */
+
+/* 브라우저 기본 여백 제거 + 박스 크기 계산 방식 통일 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* 페이지 전체 기본 글꼴과 배경 설정 */
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    background-color: #f9fafb;
+    line-height: 1.6;
+  }
+  
+  /* 모든 a 태그 기본 밑줄 제거 + 색상 상속 */
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  /* ul 기본 불릿 제거 */
+  ul {
+    list-style: none;
+  }
+  
+  /* 공통 컨테이너: 콘텐츠 최대 너비 제한 + 가운데 정렬 */
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  /* =========================
+     2. 헤더 영역
+  ========================= */
+  
+  /* 사이트 상단 바 전체 영역 */
+  .site-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  
+  /* 로고 + 네비게이션을 가로로 배치 */
+  .site-header .container {
+    display: flex;
+    justify-content: space-between; /* 양 끝 정렬 */
+    align-items: center; /* 세로 가운데 정렬 */
+    height: 64px;
+  }
+  
+  /* 로고 텍스트 스타일 */
+  .logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #2563eb;
+  }
+  
+  /* 네비게이션 메뉴 가로 정렬 */
+  .main-nav ul {
+    display: flex;
+    gap: 20px; /* 메뉴 간격 */
+  }
+  
+  /* 네비게이션 링크 스타일 */
+  .main-nav a {
+    font-weight: 500;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+  }
+  
+  /* 마우스 올렸을 때 배경 강조 */
+  .main-nav a:hover {
+    background-color: #e0e7ff;
+  }
+  
+  /* ### 미션 1 ### */
+  
+  /* .main-nav a {
+    position: relative;
+  }
+  
+  .main-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
+    background-color: #2563eb;
+    transition: width 0.2s ease;
+  }
+  
+  .main-nav a:hover::after {
+    width: 100%;
+  } */
+  
+  /* ### 미션 1 ### */
+  
+  /* =========================
+     3. 히어로 섹션
+  ========================= */
+  
+  /* 페이지 최상단 핵심 소개 영역 */
+  .hero {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  }
+  
+  /* 텍스트 영역 + 이미지 영역을 가로 배치 */
+  .hero-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+  
+  /* 왼쪽 텍스트 영역 */
+  .hero-text {
+    flex: 1; /* 남는 공간 차지 */
+  }
+  
+  /* 메인 문구 */
+  .hero-text h2 {
+    font-size: 2.4rem;
+    margin-bottom: 16px;
+    line-height: 1.3;
+  }
+  
+  /* 설명 문구 */
+  .hero-text p {
+    margin-bottom: 24px;
+    color: #555;
+  }
+  
+  /* CTA 버튼 */
+  .primary-btn {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition:
+      transform 0.15s ease,
+      box-shadow 0.15s ease;
+  }
+  
+  /* 버튼 hover 시 살짝 떠오르는 효과 */
+  .primary-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(37, 99, 235, 0.25);
+  }
+  
+  /* 오른쪽 이미지 영역 */
+  .hero-image {
+    flex: 1;
+  }
+  
+  /* 이미지 크기 조정 + 둥근 모서리 */
+  .hero-image img {
+    width: 100%;
+    border-radius: 16px;
+  }
+  
+  /* =========================
+     4. 기능 소개 섹션
+  ========================= */
+  
+  /* 섹션 전체 영역 */
+  .features {
+    padding: 80px 0;
+    background-color: #ffffff;
+  }
+  
+  /* 섹션 제목 */
+  .section-title {
+    font-size: 1.8rem;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+  
+  /* 카드들을 가로로 정렬 */
+  .feature-list {
+    display: flex;
+    gap: 24px;
+    /* 미션2 */
+    /* flex-wrap: wrap; */
+    /* 미션2 */
+  }
+  
+  /* 개별 카드 스타일 */
+  .feature-card {
+    /* 미션2 */
+    /* flex: 1 1 calc(33.33% - 16px); */
+    /* 미션2 */
+    flex: 1;
+    background-color: #f9fafb;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+  
+  /* 카드 hover 시 위로 살짝 이동 */
+  .feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  }
+  
+  /* 카드 제목 */
+  .feature-card h4 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    color: #111;
+  }
+  
+  /* 카드 설명 */
+  .feature-card p {
+    color: #555;
+  }
+  
+  /* =========================
+     5. 푸터 영역
+  ========================= */
+  
+  /* 하단 영역 전체 스타일 */
+  .site-footer {
+    background-color: #111827;
+    color: #e5e7eb;
+    padding: 32px 0;
+  }
+  
+  /* 푸터 내부 콘텐츠 가로 배치 */
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  /* 푸터 링크 스타일 */
+  .site-footer a {
+    margin-left: 16px;
+    color: #9ca3af;
+    font-size: 0.9rem;
+  }
+  
+  /* 링크 hover 시 밝게 */
+  .site-footer a:hover {
+    color: white;
+  }
+  
+  /* =========================
+     6. 반응형 처리
+  ========================= */
+  
+  /* 화면이 768px 이하일 때 레이아웃 변경 */
+  @media (max-width: 768px) {
+    /* 히어로 영역 세로 배치 */
+    .hero-content {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    /* 기능 카드도 세로 정렬 */
+    .feature-list {
+      flex-direction: column;
+    }
+  
+    /* 모바일에서 네비게이션 간격 줄이기 */
+    .main-nav ul {
+      gap: 10px;
+    }
+  }
+  
+  /* 미션2 */
+  /* 태블릿: 2열 */
+  /* @media (max-width: 1024px) {
+    .feature-card {
+      flex: 1 1 calc(50% - 12px);
+    }
+  } */
+  
+  /* 모바일: 1열 */
+  /* @media (max-width: 600px) {
+    .feature-card {
+      flex: 1 1 100%;
+    }
+  } */
+  /* 미션2 */

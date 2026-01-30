@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    css flexbox
+    Flex는 요소를 한 방향(가로 또는 세로)으로 정렬하는 시스템이다.
+
+    개념
+    flex container: display:flex가 적용된 부모
+
+    flex item: 그 안에 있느 ㄴ자식들
+
+    main axis: 주축 (기본: 가로)
+
+    cross axis: 교차축(기본: 세로)
+
+    <style>
+        div{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    </style>
+    justify-content (주축 정렬)
+
+    flex-start: 왼쪽 정렬
+    center: 가운데
+    space-between: 양 끝 배치
+    space-around: 균등 여백
+    space-evenly: 완전 균등
+
+    <header>
+        <logo></logo>
+        <menu></menu>
+    </header>
+
+    <style>
+        header{
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
+    결과는 로고는 왼쪽, 메뉴는 오른쪽 이렇게 배치
+
+    align-items(교차축 정렬)
+    center:세로 중앙
+    flex-start: 위
+    flex-end: 아래
+
+    align-items: center -> 높이가 다른 요소들도 새로 중앙 정렬
+
+    gap: flex 아이템 사이 간격 설정할 때 용이
+
+    gap: 20px;
+
+    
+
+</body>
+</html>

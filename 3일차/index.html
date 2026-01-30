@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+
+    /*
+        1. 데이터 중심 사고 (UI보다 데이터 먼저)
+        화면 만들기 전에. 데이터 구조부터 생각을 한다.
+
+        단순 HTML로 화면 표출하는거 보단, 데이터를 중심으로 화면을 그림
+    */
+   const products =  [
+        {id: 1, title: '노트북', price: 1200, category: '전자기기'},
+   ]
+   /*
+        데이터 중심 사고를 위에 데이터로 예시로 위 배열의 가격 합계, 평균 표현
+        카테고리로 필터를 걸거나, 가장 비싼 상품을 찾기 등 데이터를 통해 가능한 데이터
+        변형이 많아짐
+   */
+
+   /*
+        2. 불변성 개념
+        기존 데이터를 바꾸지 않고, 새롭게 만든다.
+   */
+  const user = {
+    name: '홍길동',
+    age: 17,
+  }
+  // 아래는 불변x
+  user.name = '김길동';
+  // 불변성 -> 원본 데이터를 변경하지 않음
+  const newUser = {
+    ...user,
+    name: '김길동',
+  };
+
+  /*
+        3. 상태(State) 개념
+  */
+  const state = {
+    isLogin: false,
+    user: null;
+  };
+
+  state = {
+    ...state,
+    isLogin: true,
+    user: {name: '홍길동'}
+  };
+
+  /*
+        4. 함수 분리 & 역할 나누기
+        한 함수는 한 일만 한다.
+  */
+  /*
+        함수 이름만 봐도 역할이 보이게
+        한 함수에 한 일만해서 유지보수 용이하도록
+        ex) 계산함수, 필터 함수, 포멧 함수
+  */
+  function getTotalPrice(items) {
+    return items.reduce((sum. item) => sum + item.price, 0)
+  }
+
+  /*
+        5. 에러를 가정하는 함수
+        항상 데이터가 정상적으로 들어올거라 생각하지 않기
+  */
+  function getUserName(user) {
+    if (!user) return '익명';
+    return user.name;
+  }
+
+</script>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevCamp</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        body {
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 100%;
+            padding: 0 5%;
+            margin: 0 auto;
+        }
+
+        header {
+            padding: 20px 0;
+            background-color: #fff;
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        .hero {
+            background-color: #f0f6ff;
+            padding: 80px 0;
+        }
+
+        .hero .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .hero-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #1f2937;
+            word-break: keep-all;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: #4b5563;
+            margin-bottom: 30px;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            background-color: #2563eb;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .features {
+            padding: 80px 0;
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 50px;
+            color: #1f2937;
+        }
+
+        .features-grid {
+            display: flex;
+            gap: 30px;
+        }
+
+        .feature-card {
+            background-color: #f9fafb;
+            padding: 30px;
+            border-radius: 12px;
+            flex: 1;
+        }
+
+        .feature-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 15px;
+            color: #111827;
+        }
+
+        .feature-card p {
+            color: #6b7280;
+            font-size: 0.95rem;
+            word-break: keep-all;
+        }
+
+        footer {
+            background-color: #111827;
+            color: #d1d5db;
+            padding: 40px 0;
+            font-size: 0.9rem;
+        }
+
+        footer .container {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .footer-links a {
+            color: #d1d5db;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .hero .container, .features-grid, footer .container {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero .container {
+                flex-direction: column-reverse;
+            }
+            nav ul {
+                display: none; 
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="#" class="logo">DevCamp</a>
+            <nav>
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>프론트엔드 개발을<br>제대로 시작하세요</h1>
+                    <p>HTML, CSS, JavaScript 그리고 React까지.<br>실무 중심으로 배우는 개발 캠프.</p>
+                    <a href="#" class="btn-primary">무료 체험 신청</a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1510051640316-54452237eff7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Stadium">
+                </div>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="container">
+                <h2>왜 DevCamp인가?</h2>
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <h3>실무 중심 커리큘럼</h3>
+                        <p>현업에서 바로 쓰는 기술 위주로 학습합니다.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>프로젝트 기반 학습</h3>
+                        <p>매일 결과물을 만들며 성장합니다.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>취업 포트폴리오 완성</h3>
+                        <p>10일 동안 최소 3~4개의 작품을 완성합니다.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 DevCamp. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

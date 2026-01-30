@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    HTML = 믄서
+    검색엔진, 브라우저, 다른 개발자 등
+    위에 애들이 이해하기 쉽도록 문서 작성에서 용이하게
+    시맨틱 태그 사용
+
+    <header>
+        페이지 머리
+        제목, 소개
+    </header>
+    <main>
+        핵심 내용
+        이 페이지 주인공
+    </main>
+    <section>
+        내용 묶음
+        주제별 영역
+    </section>
+    <article>
+        독립 콘텐츠
+        카드, 글
+    </article>
+    <footer>
+        마무리
+        저작권, 링크
+    </footer>
+
+    <div>
+        <div>
+            <div>내용</div>
+        </div>
+    </div>
+
+    <main>
+        <section>
+            <article>내용</article>
+        </section>
+    </main>
+
+    <h1></h1>
+    ~
+    <h6></h6>
+    h1~h6은 디자인용으로 사용하는게 아니라,
+    문서 계층 구조 표현용 태그다
+
+    <h1>문서 제목</h1>
+    <section>
+        <h2>하위 제목</h2>
+        <article>
+            <h3>하위 제목</h3>
+        </article>
+    </section>
+
+    이렇게 하는 이유는
+    1. 검색엔진
+    1-1. 검색봇은 heading 구조로 페이지 요약
+    
+    2. 접근성 (스크린리더)
+    2-1. 시각장애인 같은 읽는데 어려움이 있을 때 스크린리더로 h1~h6 구조로 페이지를 탐색
+
+    3. 협업 및 유지보수
+    3-1. 다른 도움없이 구조 파악에 용이
+
+    h1~h6은 글꼴 크기 태그가 아니라
+    문서 목차 태그다.
+
+    css
+
+    em, rem
+
+    px: 고정 크기
+    em: 부모 요소의 font-size 기준으로 16px = 1em
+    rem: html(root)의 font-size 기준으로 html 기본 폰트사이즈가 16px이면 16px = 1rem
+
+    <style>
+        html {
+            font-size: 16px;
+        }
+
+        section {
+            font-size: 1.25rem; /* 20px */
+            padding: 1em; /* 16px */
+        }
+    </style>
+    em은 상대적이라 컴포넌트 내부 비율 조절에 좋다
+    rem은 전체 사이트 기준 크기를 통일할 때 좋다
+</body>
+</html>
